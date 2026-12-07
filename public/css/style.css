@@ -1,0 +1,245 @@
+
+/* AttendanceTrack - Academic Editorial Theme */
+
+:root {
+    --green: #202B3C;
+    --green-light: #E9EAF0;
+    --cream: #F5F1ED;
+    --white: #FFFFFF;
+    --terracotta: #D8A39D;
+    --text: #30343B;
+    --muted: #777985;
+    --border: #E5DFDC;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px;
+    background: var(--cream);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    color: var(--green);
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: 30px;
+    border-left: 5px solid var(--terracotta);
+    padding-left: 14px;
+}
+
+a {
+    color: var(--green);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--terracotta);
+}
+
+.container, main {
+    max-width: 1150px;
+    margin: 25px auto;
+}
+
+form, table, .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 15px rgba(35, 60, 45, 0.04);
+}
+
+label {
+    display: block;
+    margin: 12px 0 7px;
+    font-weight: 600;
+    color: var(--green);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px 13px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #fdfdfb;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--green);
+}
+
+button, .btn {
+    display: inline-block;
+    padding: 10px 19px;
+    border: none;
+    border-radius: 7px;
+    background: var(--green);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 5px 3px;
+}
+
+button:hover, .btn:hover {
+    background: var(--terracotta);
+    color: #202B3C;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    padding: 0;
+    overflow: hidden;
+}
+
+th {
+    background: var(--green);
+    color: white;
+    text-align: left;
+    padding: 14px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid var(--border);
+}
+
+tr:hover td {
+    background: var(--green-light);
+}
+
+p {
+    line-height: 1.6;
+}
+
+.error, .alert-danger {
+    color: #a33f35;
+    background: #f9eae7;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.success, .alert-success {
+    color: var(--green);
+    background: var(--green-light);
+    padding: 10px;
+    border-radius: 7px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+/* Login Page */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #202B3C;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 38px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.login-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #D8A39D;
+    color: #202B3C;
+    border-radius: 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.login-card h1 {
+    border: none;
+    padding: 0;
+    margin-bottom: 8px;
+    font-size: 25px;
+}
+
+.login-subtitle {
+    color: #777985;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.login-card form {
+    text-align: left;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+}
+
+.login-button {
+    width: 100%;
+    margin: 12px 0;
+    padding: 13px;
+}
+
+.login-footer {
+    color: #999;
+    font-size: 12px;
+    margin-top: 20px;
+}
+/* Action buttons inside tables */
+
+td button,
+td .btn {
+    padding: 6px 10px;
+    margin: 3px 2px;
+    font-size: 12px;
+    width: auto;
+    display: inline-block;
+}
+
+td form {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    background: transparent;
+}
+
+td a {
+    display: inline-block;
+    padding: 6px 10px;
+    margin: 3px 2px;
+    font-size: 12px;
+}
+
